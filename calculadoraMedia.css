@@ -3,6 +3,7 @@
   margin: 0;
   text-decoration: none;
   list-style: none;
+  font-family: monospace;
 }
 
 html{
@@ -42,6 +43,14 @@ main{
     flex-direction: column;
     justify-content: space-between;
     align-self: flex-start;
+}
+
+#mostrarNotas{
+  font-size: 14px;
+  color: #000000;
+  background-color: #f9f9f9;
+  line-height: 1.5;
+  padding: 8px;
 }
 
 .inserirNotas{
