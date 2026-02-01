@@ -14,16 +14,17 @@
         <section class="calculadora">
             <section class="inserirNotas">
                 <label for="textarea">Notas:</label>
-                <input type="text" name="textarea"></textarea>
-                <button>Adicionar</button>
+                <input type="text" name="textarea" id="input">
+                <button id="send">Adicionar</button>
             </section>
             <textarea id="mostrarNotas" rows="10" cols="35" readonly style="resize: none;"></textarea>
             <section class="calculo">
-                <button>Calcular Média</button>
-                <p>A média é:</p>
+                <button id="calc">Calcular Média</button>
+                <p id="resp">A média é:</p>
             </section>
         </section>
     </main>
     <footer></footer>
+    <script src="calculadoraMedia.js"></script>
 </body>
 </html>
