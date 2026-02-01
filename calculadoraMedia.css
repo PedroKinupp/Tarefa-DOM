@@ -1,0 +1,61 @@
+*{
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  list-style: none;
+}
+
+html{
+  height: 100%;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+header{
+    background-color: rgb(85, 20, 146);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: white;
+    font-size: 20px;
+}
+
+main{
+    background-color: rgb(85, 20, 146);
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.calculadora{
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding:30px 20px;
+    margin:10px;
+    height: auto;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self: flex-start;
+}
+
+.inserirNotas{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calculo{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.calculo button{
+    width: 40%;
+}
